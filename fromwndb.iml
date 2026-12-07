@@ -2,8 +2,10 @@
 <module version="4">
   <component name="AdditionalModuleElements">
     <content url="file://$MODULE_DIR$" dumb="true">
+      <excludeFolder url="file://$MODULE_DIR$/fromwndb.iml" />
       <excludeFolder url="file://$MODULE_DIR$/images" />
       <excludeFolder url="file://$MODULE_DIR$/wndb" />
+      <excludeFolder url="file://$MODULE_DIR$/wndb2" />
       <excludeFolder url="file://$MODULE_DIR$/wndb31" />
       <excludeFolder url="file://$MODULE_DIR$/wndb_compat" />
       <excludeFolder url="file://$MODULE_DIR$/wndb_re" />
@@ -11,8 +13,6 @@
       <excludeFolder url="file://$MODULE_DIR$/wndb_xml" />
       <excludeFolder url="file://$MODULE_DIR$/wndbxx" />
       <excludeFolder url="file://$MODULE_DIR$/wndbxx_compat" />
-      <excludeFolder url="file://$MODULE_DIR$/wndb2" />
-      <excludeFolder url="file://$MODULE_DIR$/fromwndb.iml" />
     </content>
   </component>
 </module>
