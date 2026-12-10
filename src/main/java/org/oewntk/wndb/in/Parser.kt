@@ -114,6 +114,9 @@ class Parser(
      */
     private val synsetConsumer = Consumer<Synset> { synset: Synset ->
         val synsetId = synset.id.toString()
+        if (synsetId == "09226903-n")
+            println(synsetId)
+
         val type = synset.type.toChar()
         val domain = synset.domain.name2
         val members = synset.cSLemmas
@@ -160,6 +163,8 @@ class Parser(
         }
 
         // store relations by key
+        if (!pojoSynsetsById.containsKey(sense.synsetId))
+            println(sense)
         val synset = pojoSynsetsById[sense.synsetId]!!
         synset.relations?.let {
             relationsByKey[key] = it
