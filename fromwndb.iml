@@ -13,6 +13,12 @@
       <excludeFolder url="file://$MODULE_DIR$/wndb_xml" />
       <excludeFolder url="file://$MODULE_DIR$/wndbxx" />
       <excludeFolder url="file://$MODULE_DIR$/wndbxx_compat" />
+      <excludeFolder url="file://$MODULE_DIR$/out-base" />
+      <excludeFolder url="file://$MODULE_DIR$/out-base_nids" />
+      <excludeFolder url="file://$MODULE_DIR$/out-plus" />
+      <excludeFolder url="file://$MODULE_DIR$/out-plus_nids" />
+      <excludeFolder url="file://$MODULE_DIR$/wndb_compat_plus" />
+      <excludeFolder url="file://$MODULE_DIR$/wndb_plus" />
     </content>
   </component>
 </module>
